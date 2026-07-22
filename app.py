@@ -88,7 +88,7 @@ def robots():
     contenido = (
         "User-agent: *\n"
         "Allow: /\n"
-        "Sitemap: https://www.innovatech-colquencha.com/sitemap.xml\n"
+        "Sitemap: https://innovatech-colquencha.onrender.com/sitemap.xml\n"
     )
     return Response(contenido, mimetype="text/plain")
 
@@ -100,7 +100,7 @@ def sitemap():
         '<?xml version="1.0" encoding="UTF-8"?>\n'
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
         "  <url>\n"
-        "    <loc>https://www.innovatech-colquencha.com/</loc>\n"
+        "    <loc>https://innovatech-colquencha.onrender.com/</loc>\n"
         "    <changefreq>monthly</changefreq>\n"
         "    <priority>1.0</priority>\n"
         "  </url>\n"
