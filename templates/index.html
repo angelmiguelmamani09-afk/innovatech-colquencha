@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>InnovaTech Colquencha | Soluciones Tecnológicas con Impacto Social</title>
+    <meta name="description" content="InnovaTech: desarrollo web y de sistemas, redes y conectividad, soporte técnico y capacitación informática para instituciones, negocios y comunidades en Bolivia.">
+    <meta name="keywords" content="InnovaTech, desarrollo web Bolivia, soporte técnico, redes Mikrotik, capacitación informática, Colquencha">
+    <meta name="author" content="InnovaTech">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.innovatech-colquencha.com/">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='img/logo.png') }}">
+    <link rel="apple-touch-icon" href="{{ url_for('static', filename='img/logo.png') }}">
+
+    <!-- Open Graph (Facebook, WhatsApp, LinkedIn) -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="InnovaTech | Innovación Tecnológica con Impacto Real y Social">
+    <meta property="og:description" content="Soluciones tecnológicas para instituciones, organizaciones, negocios y comunidades: desarrollo web, redes, soporte técnico y capacitación digital.">
+    <meta property="og:image" content="{{ url_for('static', filename='img/logo.png', _external=True) }}">
+    <meta property="og:locale" content="es_BO">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="InnovaTech | Innovación Tecnológica con Impacto Real y Social">
+    <meta name="twitter:description" content="Soluciones tecnológicas para instituciones, organizaciones, negocios y comunidades.">
+    <meta name="twitter:image" content="{{ url_for('static', filename='img/logo.png', _external=True) }}">
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Google Analytics 4 (desactivado por ahora)
+         Para activarlo: crea una propiedad en https://analytics.google.com,
+         copia tu "ID de medición" (empieza con G-XXXXXXXXXX) y reemplázalo
+         en las 2 líneas de abajo. Luego descomenta este bloque. -->
+    <!--
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    -->
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar transparent-nav">
+            <div class="logo">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="InnovaTech Logo">
+            </div>
+
+            <button class="menu-toggle" id="mobile-menu-btn" aria-label="Abrir menú" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+
+            <ul class="nav-links" id="nav-menu">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#equipo">Equipo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+
+            <a href="https://wa.me/59168009791?text=Hola%20InnovaTech,%20deseo%20informaci%C3%B3n%20sobre%20sus%20servicios%20tecnol%C3%B3gicos." class="btn-contacto" target="_blank">Contáctanos</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-text fade-in-element">
+            <h1>Innovación tecnológica con <span class="animated-gradient-text">impacto real y social</span></h1>
+            <p>Soluciones tecnológicas para instituciones, organizaciones, negocios y comunidades.</p>
+            <div class="hero-buttons">
+                <a href="#proyectos" class="btn-hero-primary">Ver Proyectos</a>
+                <a href="#servicios" class="btn-hero-secondary">Saber Más</a>
+            </div>
+        </div>
+
+        <div class="hero-visual fade-in-element">
+            <div class="glow-circle"></div>
+            <div class="tech-box">
+                <h3 class="animated-gradient-text">InnovaTech</h3>
+                <p>Tecnología, innovación y soluciones con impacto social.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us fade-in-element" id="nosotros">
+        <div class="section-title">
+            <h2>Sobre <span class="animated-gradient-text">Nosotros</span></h2>
+            <p>En InnovaTech, aplicamos la tecnología a necesidades reales con un firme compromiso e innovación constante.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-handshake"></i>
+                <h3>Compromiso</h3>
+                <p>Trabajamos con responsabilidad en cada proyecto.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>Innovación</h3>
+                <p>Buscamos soluciones tecnológicas útiles y funcionales.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-users"></i>
+                <h3>Trabajo en Equipo</h3>
+                <p>Creemos en la colaboración para crecer juntos.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-earth-americas"></i>
+                <h3>Impacto Social</h3>
+                <p>Tecnología orientada al fortalecimiento comunitario.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="services fade-in-element" id="servicios">
+        <div class="section-title">
+            <h2>Nuestros <span class="animated-gradient-text">Servicios</span></h2>
+            <p>Soluciones tecnológicas diseñadas para empresas, organizaciones y comunidades.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card">
+                <i class="fa-solid fa-code"></i>
+                <h3>Desarrollo Web</h3>
+                <p>Creamos páginas web modernas, rápidas y optimizadas.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-laptop-code"></i>
+                <h3>Desarrollo de Sistemas</h3>
+                <p>Sistemas personalizados para automatizar procesos.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-network-wired"></i>
+                <h3>Redes y Conectividad</h3>
+                <p>Configuración de Mikrotik, redes e internet rural.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-screwdriver-wrench"></i>
+                <h3>Soporte Técnico</h3>
+                <p>Soluciones para equipos y mantenimiento tecnológico.</p>
+            </div>
+
+            <div class="card">
+                <i class="fa-solid fa-chalkboard-user"></i>
+                <h3>Capacitación Informática</h3>
+                <p>Formación tecnológica y fortalecimiento digital.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="projects fade-in-element" id="proyectos">
+        <div class="section-title">
+            <h2>Nuestros <span class="animated-gradient-text">Proyectos</span></h2>
+            <p>Experiencias y soluciones desarrolladas con enfoque real.</p>
+        </div>
+
+        <div class="cards">
+            <div class="card" onclick="abrirModal('modal-aroma')" style="cursor: pointer;">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='img/aroma-1.jpg') }}" alt="Sistema de gestión documental para transporte" loading="lazy">
+                </div>
+                <h3>Sistema de Gestión Documental y Control de Afiliados</h3>
+                <p>Plataforma web a medida con alertas de vencimiento, backup automatizado y control de vehículos.</p>
+            </div>
+
+            <div class="card" onclick="abrirModal('modal-lab')" style="cursor: pointer;">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='img/image (3).jpg') }}" alt="Laboratorio de informática en mantenimiento" loading="lazy">
+                </div>
+                <h3>Mantenimiento de Laboratorio Informático</h3>
+                <p>16 equipos intervenidos mediante mantenimiento preventivo y optimización. Pulsa para ver evidencias.</p>
+            </div>
+
+            <div class="card" onclick="abrirModal('modal-capacitacion')" style="cursor: pointer;">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='img/cap (1).jpg') }}" alt="Clase de capacitación tecnológica con estudiantes" loading="lazy">
+                </div>
+                <h3>Capacitación Tecnológica</h3>
+                <p>Programa de alfabetización digital estructurado por cursos de 1° a 6° de primaria. Pulsa para ver evidencias.</p>
+            </div>
+
+            <div class="card" onclick="abrirModal('modal-umsa')" style="cursor: pointer;">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='img/soporte 1.jpg') }}" alt="Certificado oficial de soporte técnico UMSA" loading="lazy">
+                </div>
+                <h3>Soporte Técnico UMSA Colquencha</h3>
+                <p>Servicio de soporte técnico especializado, diagnóstico y optimización avalado institucionalmente. Pulsa para ver evidencias.</p>
+            </div>
+
+            <div class="card" onclick="abrirModal('modal-curso')" style="cursor: pointer;">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='img/curso-1.jpg') }}" alt="Curso vacacional de computación para niños" loading="lazy">
+                </div>
+                <h3>Curso Vacacional de Computación para Niños</h3>
+                <p>Programa presencial de 8 a 12 años: manejo de computadora, Word, PowerPoint, internet seguro y programación con Scratch.</p>
+            </div>
+
+            <div class="card" onclick="abrirModal('modal-marquirivi')" style="cursor: pointer;">
+                <div class="card-image">
+                    <img src="{{ url_for('static', filename='img/marquirivi-1.jpg') }}" alt="Unidad Educativa Adventista de Marquirivi" loading="lazy">
+                </div>
+                <h3>Actualización de Sistemas - U.E. Adventista Marquirivi</h3>
+                <p>Instalación de Microsoft Office, actualización de programas y activación de equipos del laboratorio de informática.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- MODAL 0: SISTEMA SINDICATO TRANS AROMA NORTE -->
+    <div id="modal-aroma" class="modal-overlay">
+        <div class="modal-content-premium">
+            <span class="close-modal" onclick="cerrarModal('modal-aroma')">&times;</span>
+
+            <h2>Sistema Integral de Gestión Documental y Control de Afiliados</h2>
+            <p class="institution-subtitle">Sindicato de Transporte Mixto "Trans Aroma Norte" - Colquencha</p>
+
+            <div class="project-tags">
+                <span><i class="fa-solid fa-code"></i> Desarrollo Web a Medida</span>
+                <span><i class="fa-solid fa-database"></i> Base de Datos Relacional</span>
+                <span><i class="fa-solid fa-certificate"></i> Reconocimiento Oficial</span>
+            </div>
+
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <div class="main-img-container" onclick="expandirImagen('aroma')">
+                        <img id="foto-principal-aroma" src="{{ url_for('static', filename='img/aroma-1.jpg') }}" alt="Pantalla de ingreso del sistema" class="img-main">
+                        <div class="zoom-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver en pantalla completa</div>
+                    </div>
+                    <div class="img-thumbnails">
+                        <img src="{{ url_for('static', filename='img/aroma-1.jpg') }}" class="thumb-aroma active" onclick="cambiarFoto(this, 'aroma')" alt="Pantalla de ingreso del sistema" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/aroma-2.jpg') }}" class="thumb-aroma" onclick="cambiarFoto(this, 'aroma')" alt="Panel de control de afiliados y vehículos" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/aroma-3.jpg') }}" class="thumb-aroma" onclick="cambiarFoto(this, 'aroma')" alt="Equipo trabajando en el sistema" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/aroma-4.jpg') }}" class="thumb-aroma" onclick="cambiarFoto(this, 'aroma')" alt="Gestión documental en oficina" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="modal-text-content">
+                    <h3>Gestión de Seguridad y Roles</h3>
+                    <p>Implementamos un sistema de autenticación seguro con distinción de privilegios entre administradores y operadores, controlando quién puede ver, editar o eliminar información sensible del sindicato.</p>
+
+                    <h3>Base de Datos y Control Documental</h3>
+                    <p>Diseñamos una base de datos relacional para el control de socios, vehículos y documentación legal, con un módulo de carga, visualización y gestión de archivos (Carnet, Licencia, SOAT, RUAT, Inspección Técnica) e indicadores de estado de vigencia.</p>
+
+                    <h3>Alertas Tempranas y Búsqueda Inteligente</h3>
+                    <p>Desarrollamos un panel con detección automática de documentos próximos a vencer para evitar sanciones, junto con un buscador multivariable por nombre, C.I., placa o código interno, organizado por categorías (Minibuses, Volquetas y otros).</p>
+
+                    <h3>Reportería, Respaldo y Soporte Técnico</h3>
+                    <p>El sistema exporta datos a Excel y cuenta con un módulo de backup automatizado para proteger la información. Complementamos el proyecto con mantenimiento preventivo y correctivo de los equipos de cómputo de la oficina central.</p>
+
+                    <div class="certification-badge">
+                        <p>Todo el trabajo fue certificado oficialmente por la Directiva del Sindicato de Transporte Mixto "Trans Aroma Norte", en reconocimiento al cumplimiento de los estándares de calidad y funcionalidad requeridos por la institución.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 1: MANTENIMIENTO LABORATORIO -->
+    <div id="modal-lab" class="modal-overlay">
+        <div class="modal-content-premium">
+            <span class="close-modal" onclick="cerrarModal('modal-lab')">&times;</span>
+            
+            <h2>Mantenimiento de Laboratorio Informático</h2>
+            <p class="institution-subtitle">Unidad Educativa Adventista Colquencha</p>
+            
+            <div class="project-tags">
+                <span><i class="fa-solid fa-desktop"></i> 16 Equipos</span>
+                <span><i class="fa-solid fa-microchip"></i> Hardware & Software</span>
+                <span><i class="fa-solid fa-graduation-cap"></i> Impacto Social</span>
+            </div>
+
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <div class="main-img-container" onclick="expandirImagen('default')">
+                        <img id="foto-principal" src="{{ url_for('static', filename='img/image (3).jpg') }}" alt="Laboratorio Operativo" class="img-main">
+                        <div class="zoom-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver en pantalla completa</div>
+                    </div>
+                    <div class="img-thumbnails">
+                        <img src="{{ url_for('static', filename='img/image (3).jpg') }}" class="thumb active" onclick="cambiarFoto(this, 'default')" alt="Laboratorio Operativo" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/image (1).jpg') }}" class="thumb" onclick="cambiarFoto(this, 'default')" alt="Falla de Sistema - Pantalla Azul" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/image (2).jpg') }}" class="thumb" onclick="cambiarFoto(this, 'default')" alt="Intervención de Hardware - Placa Madre" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/image (4).jpg') }}" class="thumb" onclick="cambiarFoto(this, 'default')" alt="Acto de Entrega y Apthapi Comunitario" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/image (5).jpg') }}" class="thumb" onclick="cambiarFoto(this, 'default')" alt="Agradecimiento Institucional Colquencha" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="modal-text-content">
+                    <h3>El Desafío Técnico</h3>
+                    <p>Varios equipos del laboratorio estaban fuera de servicio debido a fallas comunes de software (virus, sistemas lentos o desconfigurados) y a la acumulación de polvo interna que causaba sobrecalentamiento.</p>
+                    
+                    <h3>Trabajo Realizado</h3>
+                    <p>Realizamos una limpieza física interna de los componentes, cambiamos la pasta térmica de los procesadores para evitar que se apaguen y reinstalamos los sistemas operativos que estaban dañados.</p>
+                    
+                    <h3>Material de Apoyo</h3>
+                    <p>Para aprovechar los equipos al máximo, instalamos programas educativos y enciclopedias digitales offline, permitiendo que los estudiantes puedan investigar y estudiar sin necesidad de contar con una conexión a internet.</p>
+                    
+                    <h3>Resultado</h3>
+                    <p>Logramos recuperar y dejar completamente operativos las estaciones de trabajo del laboratorio, garantizando que los alumnos cuenten con las herramientas necesarias para pasar sus clases de computación.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: CAPACITACIÓN POR CURSOS -->
+    <div id="modal-capacitacion" class="modal-overlay">
+        <div class="modal-content-premium">
+            <span class="close-modal" onclick="cerrarModal('modal-capacitacion')">&times;</span>
+            
+            <h2>Programa de Capacitación Informática Integral</h2>
+            <p class="institution-subtitle">Formación Escolar en la Unidad Educativa Colquencha</p>
+            
+            <div class="project-tags">
+                <span><i class="fa-solid fa-children"></i> 1° a 6° de Primaria</span>
+                <span><i class="fa-solid fa-chalkboard-user"></i> Cobertura Anual</span>
+                <span><i class="fa-solid fa-seedling"></i> Inclusión Digital</span>
+            </div>
+
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <div class="main-img-container" onclick="expandirImagen('cap')">
+                        <img id="foto-principal-cap" src="{{ url_for('static', filename='img/cap (1).jpg') }}" alt="Clases de computación primaria" class="img-main">
+                        <div class="zoom-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver en pantalla completa</div>
+                    </div>
+                    <div class="img-thumbnails">
+                        <img src="{{ url_for('static', filename='img/cap (1).jpg') }}" class="thumb-cap active" onclick="cambiarFoto(this, 'cap')" alt="Clases teórico-prácticas" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/cap (2).jpg') }}" class="thumb-cap" onclick="cambiarFoto(this, 'cap')" alt="Estudiantes interactuando con la tecnología" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/cap (3).jpg') }}" class="thumb-cap" onclick="cambiarFoto(this, 'cap')" alt="Uso didáctico de proyectores multimedia" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/cap (4).jpg') }}" class="thumb-cap" onclick="cambiarFoto(this, 'cap')" alt="Participación y dinamismo en el aula" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/cap (5).jpg') }}" class="thumb-cap" onclick="cambiarFoto(this, 'cap')" alt="Guiado personalizado por el equipo InnovaTech" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="modal-text-content">
+                    <h3>Enfoque de la Capacitación</h3>
+                    <p>Acompañamos a los estudiantes en su aprendizaje desde cero, asegurando que se familiaricen con la computadora de forma práctica, pierdan el miedo a la tecnología y desarrollen habilidades útiles para su educación.</p>
+                    
+                    <h3>Contenido por Cursos</h3>
+                    <p><strong>1° y 2° de Primaria: Manejo Básico y Coordinación</strong><br>
+                    Introducción al encendido y apagado correcto del equipo. Prácticas iniciales con el movimiento del ratón (mouse) y reconocimiento de las teclas principales mediante dinámicas educativas adaptadas a su edad.</p>
+                    
+                    <h3>3° y 4° de Primaria: Introducción al Sistema Operativo</h3>
+                    <p>Aprendizaje sobre el uso del escritorio, qué son los archivos y cómo crear, renombrar y organizar sus propias carpetas. Primeros ejercicios de mecanografía para escribir palabras y textos cortos de manera fluida.</p>
+                    
+                    <h3>5° y 6° de Primaria: Herramientas de Oficina y Cuidado del Equipo</h3>
+                    <p>Primeros pasos en el procesador de textos (Word) para la creación de documentos escolares sencillos, nociones básicas de filas y columnas en hojas de cálculo (Excel), y pautas fundamentales sobre el cuidado físico de las computadoras.</p>
+                    
+                    <h3>Dedicación en el Aula</h3>
+                    <p>El equipo de <strong>InnovaTech</strong> trabaja de manera directa y personalizada en cada clase, apoyando banco por banco a los alumnos para garantizar que comprendan los conceptos básicos y aprovechen al máximo el laboratorio de computación.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 3: SOPORTE UMSA COLQUENCHA -->
+    <div id="modal-umsa" class="modal-overlay">
+        <div class="modal-content-premium">
+            <span class="close-modal" onclick="cerrarModal('modal-umsa')">&times;</span>
+            
+            <h2>Soporte Técnico Especializado e Institucional</h2>
+            <p class="institution-subtitle">Sede Universitaria Colquencha - Universidad Mayor de San Andrés (UMSA)</p>
+            
+            <div class="project-tags">
+                <span><i class="fa-solid fa-building-columns"></i> Sede UMSA</span>
+                <span><i class="fa-solid fa-screwdriver-wrench"></i> Soporte Especializado</span>
+                <span><i class="fa-solid fa-certificate"></i> Reconocimiento Oficial</span>
+            </div>
+
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <div class="main-img-container" onclick="expandirImagen('umsa')">
+                        <img id="foto-principal-umsa" src="{{ url_for('static', filename='img/soporte 1.jpg') }}" alt="Certificado Oficial UMSA InnovaTech" class="img-main">
+                        <div class="zoom-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver en pantalla completa</div>
+                    </div>
+                    <div class="img-thumbnails">
+                        <img src="{{ url_for('static', filename='img/soporte 1.jpg') }}" class="thumb-umsa active" onclick="cambiarFoto(this, 'umsa')" alt="Certificado oficial UMSA" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/soporte 2.jpg') }}" class="thumb-umsa" onclick="cambiarFoto(this, 'umsa')" alt="Diagnóstico con multímetro" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/soporte 3.jpg') }}" class="thumb-umsa" onclick="cambiarFoto(this, 'umsa')" alt="Purga técnica del sistema continuo" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/soporte 4.jpg') }}" class="thumb-umsa" onclick="cambiarFoto(this, 'umsa')" alt="Instalación limpia de software" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/soporte 5.jpg') }}" class="thumb-umsa" onclick="cambiarFoto(this, 'umsa')" alt="Clonación bit a bit de almacenamiento" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/soporte 6.jpg') }}" class="thumb-umsa" onclick="cambiarFoto(this, 'umsa')" alt="Mantenimiento físico y calibración" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="modal-text-content">
+                    <h3>Rehabilitación Electrónica y Recuperación de Datos (PC de Escritorio)</h3>
+                    <p>Llevamos a cabo una intervención técnica profunda en un equipo que se encontraba fuera de servicio. Realizamos el diagnóstico y la reparación a nivel de circuito en la misma placa base (Mainboard) solucionando la falla de energía, integramos un nuevo módulo de memoria RAM y aplicamos un mantenimiento físico integral con cambio de pasta térmica y lubricación de ventiladores mediante aceite de precisión. Este procedimiento logró la recuperación total de los archivos institucionales críticos.</p>
+                    
+                    <h3>Optimización y Reinstalación de Software (Laptops)</h3>
+                    <p>Para solucionar problemas de ralentización severa en dos computadoras portátiles de la sede, ejecutamos una instalación limpia desde cero de sistemas operativos Windows adaptados a los recursos de hardware de cada equipo. Además, actualizamos la suite de oficina migrando las estaciones de la versión Word 2013 a Office 2021, garantizando herramientas modernas para el trabajo universitario.</p>
+                    
+                    <h3>Mantenimiento Correctivo de Unidad de Impresión</h3>
+                    <p>Intervenimos un equipo con sistema continuo de tinta que presentaba fallas en la inyección de color. El trabajo consistió en una limpieza profunda mediante purga técnica y la extracción de burbujas de aire retenidas en los dampers e inyectores empleando succión regulada, restableciendo por completo el flujo regular de los canales y la fidelidad de impresión.</p>
+                    
+                    <h3>Preparación para Migración de Datos</h3>
+                    <p>Planificamos y estructuramos un entorno seguro para la clonación bit a bit del disco duro de una computadora de escritorio, asegurando la viabilidad técnica de la transferencia y salvaguardando de manera estricta todas las configuraciones y los datos institucionales preexistentes.</p>
+                    
+                    <h3>Garantía y Aval Universitario</h3>
+                    <p>Todas las intervenciones y servicios técnicos descritos cumplen de forma estricta con los estándares de funcionalidad exigidos por esta casa de estudios superiores, habiendo recibido el reconocimiento formal por parte de la Coordinación y Dirección de la Sede Universitaria Colquencha de la UMSA.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 4: CURSO VACACIONAL DE COMPUTACIÓN -->
+    <div id="modal-curso" class="modal-overlay">
+        <div class="modal-content-premium">
+            <span class="close-modal" onclick="cerrarModal('modal-curso')">&times;</span>
+
+            <h2>Curso Vacacional de Computación para Niños</h2>
+            <p class="institution-subtitle">Colquencha, La Paz - Modalidad presencial</p>
+
+            <div class="project-tags">
+                <span><i class="fa-solid fa-child"></i> Niños de 8 a 12 años</span>
+                <span><i class="fa-solid fa-gamepad"></i> Aprendizaje Lúdico</span>
+                <span><i class="fa-solid fa-award"></i> Proyecto Final + Certificado</span>
+            </div>
+
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <div class="main-img-container" onclick="expandirImagen('curso')">
+                        <img id="foto-principal-curso" src="{{ url_for('static', filename='img/curso-1.jpg') }}" alt="Afiche del curso vacacional de computación" class="img-main">
+                        <div class="zoom-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver en pantalla completa</div>
+                    </div>
+                    <div class="img-thumbnails">
+                        <img src="{{ url_for('static', filename='img/curso-1.jpg') }}" class="thumb-curso active" onclick="cambiarFoto(this, 'curso')" alt="Afiche del curso y primera clase" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/curso-2.jpg') }}" class="thumb-curso" onclick="cambiarFoto(this, 'curso')" alt="Clase de internet seguro" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/curso-3.jpg') }}" class="thumb-curso" onclick="cambiarFoto(this, 'curso')" alt="Práctica de digitación y computadoras" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/curso-4.jpg') }}" class="thumb-curso" onclick="cambiarFoto(this, 'curso')" alt="Estudiantes usando las computadoras" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/curso-5.jpg') }}" class="thumb-curso" onclick="cambiarFoto(this, 'curso')" alt="Cierre del curso con los estudiantes" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="modal-text-content">
+                    <h3>Manejo Básico y Ofimática</h3>
+                    <p>Enseñamos a los niños el manejo básico de la computadora junto con las herramientas de ofimática más usadas: Word y PowerPoint, sentando las bases para su desempeño académico y digital.</p>
+
+                    <h3>Internet Seguro</h3>
+                    <p>Dedicamos una parte importante del programa a explicar qué es el internet, para qué sirven las redes sociales y el correo electrónico, y sobre todo cómo navegar de forma segura: no compartir datos personales, no aceptar a desconocidos y pedir ayuda a un adulto ante cualquier situación extraña.</p>
+
+                    <h3>Aprendizaje Lúdico y Programación</h3>
+                    <p>Combinamos juegos educativos con las primeras nociones de programación usando Scratch, para que los niños se familiaricen con la lógica de programación de una forma entretenida y accesible a su edad.</p>
+
+                    <h3>Proyecto Final y Certificación</h3>
+                    <p>El programa cierra con un proyecto final elaborado por cada estudiante y la entrega de un certificado de participación, reconociendo el esfuerzo y el aprendizaje logrado durante el curso.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 5: ACTUALIZACIÓN DE SISTEMAS U.E. ADVENTISTA MARQUIRIVI -->
+    <div id="modal-marquirivi" class="modal-overlay">
+        <div class="modal-content-premium">
+            <span class="close-modal" onclick="cerrarModal('modal-marquirivi')">&times;</span>
+
+            <h2>Actualización y Activación de Equipos</h2>
+            <p class="institution-subtitle">Unidad Educativa Adventista de Marquirivi</p>
+
+            <div class="project-tags">
+                <span><i class="fa-solid fa-desktop"></i> Laboratorio de Informática</span>
+                <span><i class="fa-solid fa-arrows-rotate"></i> Actualización de Software</span>
+                <span><i class="fa-solid fa-key"></i> Activación de Equipos</span>
+            </div>
+
+            <div class="modal-grid">
+                <div class="modal-gallery">
+                    <div class="main-img-container" onclick="expandirImagen('marquirivi')">
+                        <img id="foto-principal-marquirivi" src="{{ url_for('static', filename='img/marquirivi-1.jpg') }}" alt="Unidad Educativa Adventista de Marquirivi" class="img-main">
+                        <div class="zoom-overlay"><i class="fa-solid fa-magnifying-glass-plus"></i> Ver en pantalla completa</div>
+                    </div>
+                    <div class="img-thumbnails">
+                        <img src="{{ url_for('static', filename='img/marquirivi-1.jpg') }}" class="thumb-marquirivi active" onclick="cambiarFoto(this, 'marquirivi')" alt="Fachada de la Unidad Educativa Adventista de Marquirivi" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/marquirivi-2.jpg') }}" class="thumb-marquirivi" onclick="cambiarFoto(this, 'marquirivi')" alt="Recepción e instalación de equipos" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/marquirivi-3.jpg') }}" class="thumb-marquirivi" onclick="cambiarFoto(this, 'marquirivi')" alt="Organización del laboratorio de informática" loading="lazy">
+                        <img src="{{ url_for('static', filename='img/marquirivi-4.jpg') }}" class="thumb-marquirivi" onclick="cambiarFoto(this, 'marquirivi')" alt="Estudiantes usando el laboratorio actualizado" loading="lazy">
+                    </div>
+                </div>
+
+                <div class="modal-text-content">
+                    <h3>Actualización de Programas</h3>
+                    <p>Realizamos la actualización de los programas y sistemas operativos de los equipos del laboratorio de informática, dejándolos al día y funcionando de manera óptima para el uso académico de los estudiantes.</p>
+
+                    <h3>Instalación de Microsoft Office</h3>
+                    <p>Instalamos la suite de Microsoft Office en las computadoras del laboratorio, dotando a la institución de las herramientas de ofimática necesarias para las clases de informática y el trabajo administrativo.</p>
+
+                    <h3>Activación y Puesta en Marcha de Equipos</h3>
+                    <p>Nos encargamos de la activación y puesta en marcha de los equipos del laboratorio, organizando la instalación física y dejando todo listo para que los estudiantes puedan comenzar a usarlos sin inconvenientes.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    {# ============================================================
+       SECCION DE TESTIMONIOS - desactivada hasta tener frases reales.
+       Para reactivarla: quita las llaves de comentario Jinja que
+       envuelven el bloque de abajo, reemplaza los textos "Pendiente"
+       por las citas reales, y vuelve a agregar los enlaces
+       "Testimonios" en el menu (junto a Proyectos/Equipo) y en el footer.
+       ============================================================ #}
+    {#
+    <section class="testimonios fade-in-element" id="testimonios">
+        <div class="section-title">
+            <h2>Lo que dicen <span class="animated-gradient-text">de nosotros</span></h2>
+            <p>Instituciones y personas que ya trabajaron con InnovaTech.</p>
+        </div>
+        <div class="testimonios-grid">
+            <div class="testimonio-card">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>[Pendiente: escribe aquí la frase real de la persona o institución, por ejemplo del director del colegio o de UMSA]</p>
+                <div class="testimonio-autor">
+                    <strong>[Nombre del autor]</strong>
+                    <span>[Cargo / Institución]</span>
+                </div>
+            </div>
+            <div class="testimonio-card">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>[Pendiente: segunda frase real]</p>
+                <div class="testimonio-autor">
+                    <strong>[Nombre del autor]</strong>
+                    <span>[Cargo / Institución]</span>
+                </div>
+            </div>
+            <div class="testimonio-card">
+                <i class="fa-solid fa-quote-left"></i>
+                <p>[Pendiente: tercera frase real]</p>
+                <div class="testimonio-autor">
+                    <strong>[Nombre del autor]</strong>
+                    <span>[Cargo / Institución]</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    #}
+
+    <section class="team fade-in-element" id="equipo">
+        <div class="section-title">
+            <h2>Nuestro <span class="animated-gradient-text">Equipo</span></h2>
+            <p>Profesionales y técnicos comprometidos con la innovación, el desarrollo y las soluciones reales.</p>
+        </div>
+
+        <div class="team-photo-wrapper">
+            <img src="{{ url_for('static', filename='img/equipo-innovatech.jpg') }}" alt="Equipo completo de InnovaTech en Colquencha" class="team-photo" loading="lazy">
+            <div class="team-photo-caption">
+                <i class="fa-solid fa-users"></i>
+                <span>El equipo InnovaTech en Colquencha, La Paz</span>
+            </div>
+        </div>
+
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="member-avatar">MA</div>
+                <h3>Miguel Angel Choquehuanca</h3>
+                <p>Coordinación Tecnológica y Redes</p>
+            </div>
+            <div class="team-card">
+                <div class="member-avatar">EP</div>
+                <h3>Eduardo Patty Churqui</h3>
+                <p>Operaciones Tecnológicas</p>
+            </div>
+            <div class="team-card">
+                <div class="member-avatar">RM</div>
+                <h3>Rodrigo Mamani Mamani</h3>
+                <p>Soporte Técnico Especializado</p>
+            </div>
+            <div class="team-card">
+                <div class="member-avatar">AC</div>
+                <h3>Anhay Choquehuanca</h3>
+                <p>Capacitación Tecnológica</p>
+            </div>
+            <div class="team-card">
+                <div class="member-avatar">CF</div>
+                <h3>Claudia Fernandez Condori</h3>
+                <p>Formación y Didáctica Digital</p>
+            </div>
+            <div class="team-card">
+                <div class="member-avatar">NB</div>
+                <h3>Nayeli Blanco Miranda</h3>
+                <p>Formación y Apoyo Técnico</p>
+            </div>
+            <div class="team-card">
+                <div class="member-avatar">LH</div>
+                <h3>Luz Clara Huanca</h3>
+                <p>Formación y Apoyo Técnico</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO ACTUALIZADA SEGÚN IMAGE_1BF77B.PNG -->
+    <section class="contact-action-section fade-in-element" id="contacto">
+        <div class="action-card">
+            <h2>Contáctate con <span>Nosotros</span></h2>
+            <p>Déjanos un mensaje a través de nuestra línea directa de atención para coordinar cualquier requerimiento.</p>
+            
+            <div class="contact-channels">
+                <a href="https://wa.me/59168009791?text=Hola%20InnovaTech,%20deseo%20coordinar%20una%20revisi%C3%B3n%20de%20soporte%20o%20sistemas." class="channel-btn whatsapp-style" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i> Consultoría WhatsApp
+                </a>
+                <a href="mailto:innovatech.colquencha@gmail.com" class="channel-btn mail-style">
+                    <i class="fa-solid fa-envelope"></i> innovatech.colquencha@gmail.com
+                </a>
+            </div>
+
+            <form id="form-contacto" class="contact-form">
+                <!-- Campo trampa anti-spam: invisible para personas, los bots lo suelen llenar -->
+                <div class="cf-honeypot" aria-hidden="true">
+                    <label for="cf-website">No llenar este campo</label>
+                    <input type="text" name="website" id="cf-website" tabindex="-1" autocomplete="off">
+                </div>
+                <div class="form-row">
+                    <input type="text" name="nombre" id="cf-nombre" placeholder="Tu nombre" required>
+                    <input type="email" name="email" id="cf-email" placeholder="Tu correo" required>
+                </div>
+                <textarea name="mensaje" id="cf-mensaje" rows="4" placeholder="Cuéntanos qué necesitas..." required></textarea>
+                <button type="submit" id="cf-submit">Enviar mensaje</button>
+                <p id="cf-status" class="cf-status"></p>
+            </form>
+        </div>
+    </section>
+
+    <section class="team-illustration fade-in-element">
+        <div class="illustration-wrapper">
+            <img src="{{ url_for('static', filename='img/equipo-ilustracion.jpg') }}" alt="Ilustración artística del equipo InnovaTech" loading="lazy">
+            <p><i class="fa-solid fa-wand-magic-sparkles"></i> Así nos imaginamos, con un poco de magia digital</p>
+        </div>
+    </section>
+
+    <div id="lightbox-visor" class="lightbox-overlay" onclick="cerrarLightbox()">
+        <span class="close-lightbox">&times;</span>
+        <img id="img-maximizada" src="" alt="Vista ampliada">
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-brand">
+                <img src="{{ url_for('static', filename='img/logo.png') }}" alt="InnovaTech Logo" loading="lazy">
+                <p>Innovación tecnológica con impacto real y social en Colquencha, La Paz.</p>
+            </div>
+
+            <div class="footer-links">
+                <h4>Enlaces</h4>
+                <a href="#inicio">Inicio</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#servicios">Servicios</a>
+                <a href="#proyectos">Proyectos</a>
+                <a href="#equipo">Equipo</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Contacto</h4>
+                <a href="mailto:innovatech.colquencha@gmail.com"><i class="fa-solid fa-envelope"></i> innovatech.colquencha@gmail.com</a>
+                <a href="https://wa.me/59168009791" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://maps.app.goo.gl/dimJpy3dUr6FW7rdA" target="_blank"><i class="fa-solid fa-location-dot"></i> Colquencha, La Paz</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>© 2026 InnovaTech-Colquencha | Innovación tecnológica para el futuro</p>
+        </div>
+    </footer>
+
+    <a href="https://wa.me/59168009791" class="whatsapp" target="_blank">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
